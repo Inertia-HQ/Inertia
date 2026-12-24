@@ -47,7 +47,7 @@ The attribution credit must be visible inside the application UI
 
 Required credit text (exact):
 
-> Honorable mention to â€” https://github.com/Inertia-HQ/Inertia
+> Honorable mention to - https://github.com/Inertia-HQ/Inertia
 
 ---
 
